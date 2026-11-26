@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Erasmo Freire dos Santos
 
-### QA Automate and RPA Developer in Brazil
+### QA Automate Enginner and RPA Developer in Brazil
 
 <img src="https://github.com/erasmofreire.png" alt="Erasmo Freire dos Santos" width="150" height="150" style="border-radius: 50%;" />
 
@@ -48,7 +48,9 @@ Passionate about technology, process optimization, and building reliable automat
 
 | Company | Position | Duration |
 |---|---|---|
-| QI Tech | QA Engineer SR | 2023-06 - Present |
+| QI Tech | QA Engineer SR | 2023-06 - 2026-06 |
+| PagBank | QA Engineer SR | 2021-06 - 2023-01 |
+| Everis  | QA Consult  PL | 2020-04 - 2021-04 |
 
 ### QA Engineer SR at QI Tech
 *Sao Paulo - SP - Brazil*
